@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/my_menu"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:menu="@menu/menu"
+        app:title="@string/app_name"
+        app:titleCentered="true" />
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivmale"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginEnd="16dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/male"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/iv_heart"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearance="@style/RoundedImageView" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivfemale"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginStart="16dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/female"
+        app:layout_constraintStart_toEndOf="@id/iv_heart"
+        app:layout_constraintTop_toTopOf="@id/ivmale"
+        app:shapeAppearance="@style/RoundedImageView" />
+
+    <ImageView
+        android:id="@+id/iv_heart"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/heart"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        />
+
+    <TextView
+        android:id="@+id/tvmale"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Male"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@id/ivmale"
+        app:layout_constraintStart_toStartOf="@id/ivmale"
+        app:layout_constraintTop_toBottomOf="@id/ivmale" />
+
+    <TextView
+        android:id="@+id/tvfemale"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Female"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@id/ivfemale"
+        app:layout_constraintStart_toStartOf="@id/ivfemale"
+        app:layout_constraintTop_toBottomOf="@id/ivfemale" />
+
+    <com.google.android.material.button.MaterialButton
+        app:cornerRadius="8dp"
+        android:id="@+id/btyear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="JUN 01, 2020"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@id/tvfemale"
+        app:layout_constraintStart_toStartOf="@id/tvmale"
+        app:layout_constraintTop_toBottomOf="@id/tvmale" />
+
+    <TextView
+        app:cornerRadius="8dp"
+        android:id="@+id/bt_days"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_date"
+        android:layout_marginTop="20dp"
+        android:text="1483 DAYS"
+        android:textSize="30sp"
+        app:layout_constraintEnd_toEndOf="@id/btyear"
+        app:layout_constraintStart_toStartOf="@id/btyear"
+        app:layout_constraintTop_toBottomOf="@id/btyear" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
